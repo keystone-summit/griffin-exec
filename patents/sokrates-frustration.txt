@@ -1,0 +1,106 @@
+PROVISIONAL PATENT APPLICATION (DRAFT)
+
+Title: SOKRATES FRUSTRATION-DETECTION QUESTION ENGINE
+       A Method and System for Adaptive Socratic Dialogue Driven by
+       Real-Time Affective-State Inference
+
+Inventor: John (Griffin Hall)
+Priority Date: 2026-05-23
+Priority Reference: griffin-exec-dashboard commit 0a155db
+Live Implementation: griffin-hall.vercel.app
+Drafting Status: STARTER DRAFT — review with IP counsel before USPTO submission
+
+================================================================
+1. FIELD OF THE INVENTION
+================================================================
+The invention relates to interactive computer-implemented tutoring
+systems, and more particularly to a question-generation engine that
+adapts the next pedagogical prompt presented to a learner in response
+to real-time inference of the learner's affective state — specifically
+detected frustration — from the surface features of the learner's
+free-text responses.
+
+================================================================
+2. BACKGROUND
+================================================================
+Conventional intelligent tutoring systems advance through a
+predetermined Socratic question tree, branching only on the semantic
+correctness of the learner's answer. They do not modulate question
+difficulty, scope, or framing as a function of detected affect. As a
+consequence, learners exhibiting rising frustration are typically
+escalated rather than de-escalated, producing disengagement and high
+session-abandonment rates in K-12 deployments.
+
+================================================================
+3. SUMMARY OF THE INVENTION
+================================================================
+The invention provides a system and method comprising:
+
+  (a) A response-ingestion stage that receives free-text learner
+      replies to a Socratic prompt;
+
+  (b) A frustration-detection stage that computes one or more
+      affect-state signals from the lexical, syntactic, punctuation,
+      length, and revision-history features of the learner's reply,
+      and produces a bounded frustration score;
+
+  (c) A question-selection stage that selects the next prompt from
+      a candidate pool by ranking candidates against BOTH the
+      learner's inferred conceptual gap AND the current frustration
+      score, such that rising frustration shifts selection toward
+      narrower-scope, lower-cognitive-load, and more scaffolded
+      candidates rather than toward more challenging ones; and
+
+  (d) An adjudication stage that, when the frustration score exceeds
+      a threshold, may interrupt the Socratic loop entirely and emit
+      a non-question intervention (e.g., direct explanation, break
+      offer, or topic pivot).
+
+================================================================
+4. BRIEF DESCRIPTION OF THE EMBODIMENT
+================================================================
+In one embodiment, the frustration-detection stage extracts:
+  - all-caps token ratio,
+  - exclamation and question-mark density,
+  - profanity / emphatic-negation tokens,
+  - reply-length collapse relative to a rolling baseline,
+  - retry / "I don't know" / "this is stupid" pattern matches,
+  - inter-turn latency.
+
+These features are combined into a single 0..1 score by a small
+deterministic model whose weights are tuned per age band. The
+selection stage uses the score as a soft penalty against
+question difficulty in the candidate ranker.
+
+================================================================
+5. NOVELTY STATEMENT
+================================================================
+What is novel and non-obvious is the COUPLING of real-time
+frustration inference to question selection in a Socratic tutoring
+loop. Prior systems either (i) detect affect without acting on it,
+or (ii) branch on answer correctness without detecting affect. The
+combination — affect-coupled Socratic descent — is not, to the
+inventor's knowledge, present in the prior art as of the priority
+date above.
+
+================================================================
+6. CLAIMS (PROVISIONAL SKETCH — NON-LIMITING)
+================================================================
+A computer-implemented method for adaptive Socratic tutoring,
+comprising: receiving a free-text response from a learner;
+computing a bounded affect score representing inferred learner
+frustration from said response; selecting a next Socratic prompt
+from a candidate pool by ranking candidates against both a
+conceptual-gap signal and said affect score, wherein an elevated
+affect score biases selection toward lower-cognitive-load
+candidates; and, when said affect score exceeds a configured
+threshold, interrupting the Socratic loop in favor of a non-
+question intervention.
+
+================================================================
+END OF STARTER DRAFT
+================================================================
+This file is committed to the Griffin Exec Dashboard for review
+access only. It is NOT a filed patent application. File the
+provisional with USPTO within 30 days of the priority date to
+lock the date and obtain "Patent Pending" status.

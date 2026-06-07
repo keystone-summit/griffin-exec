@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "doc_title": "Griffin Hall — Intellectual Property Brief",
+  "owner": {
+    "principal": "John (last name TBD before any USPTO filing)",
+    "contact_email": "villageatpine@osteostrong.me",
+    "business_entity": "TBD — recommend forming a Pennsylvania LLC (e.g. \"Griffin Hall, LLC\") before any USPTO filing so the assignee is the entity, not the natural person.",
+    "principal_address_redacted": true,
+    "jurisdiction": "United States — Pennsylvania domicile",
+    "live_implementations": [
+      "https://griffin-hall.vercel.app",
+      "https://griffin-exec-dashboard.vercel.app"
+    ]
+  },
+  "patents": [
+    {
+      "id": "pp-sokrates-frustration",
+      "title": "Sokrates Frustration-Detection Question Engine",
+      "novel_invention_summary": "A method and system for adaptive Socratic dialogue in which the next pedagogical prompt is selected as a function of real-time inference of learner frustration from surface features of free-text replies, rather than only from semantic correctness of the answer.",
+      "status": "drafted",
+      "inventor": "John (Griffin Hall)",
+      "assignee": "Griffin Hall, LLC (pending entity formation)",
+      "drafted_date": "2026-05-23",
+      "filed_date": null,
+      "uspto_application_number": null,
+      "priority_date_reference": "griffin-exec-dashboard commit 0a155db",
+      "conversion_deadline": null,
+      "doc_path": "/patents/sokrates-frustration.txt",
+      "estimated_filing_cost_diy_usd": 300,
+      "estimated_filing_cost_attorney_usd": 1500,
+      "notes": "Strongest novelty in the portfolio. Working implementation already live, which strengthens the prior-art posture and gives a fixed reduction-to-practice date. File provisional within 30 days."
+    },
+    {
+      "id": "pp-modern-bridge",
+      "title": "Modern Bridge Generator",
+      "novel_invention_summary": "A method for generating politically-neutral concept bridges that map classical source material (Greek, Roman, Founding-era) to contemporary learner context without introducing partisan framing in the bridging passage.",
+      "status": "drafted",
+      "inventor": "John (Griffin Hall)",
+      "assignee": "Griffin Hall, LLC (pending entity formation)",
+      "drafted_date": "2026-05-23",
+      "filed_date": null,
+      "uspto_application_number": null,
+      "priority_date_reference": null,
+      "conversion_deadline": null,
+      "doc_path": "/patents/modern-bridge-generator.txt",
+      "estimated_filing_cost_diy_usd": 300,
+      "estimated_filing_cost_attorney_usd": 1500,
+      "notes": "Working implementation live in Sokrates AI. File provisional within 30 days."
+    },
+    {
+      "id": "pp-personal-ai-code-builder",
+      "title": "Personal AI Code Builder",
+      "novel_invention_summary": "A child-safe code-authoring assistant that scaffolds runnable programs from natural-language descriptions, constrained by a curriculum-graph that gates which language constructs are available at each developmental stage.",
+      "status": "drafted",
+      "inventor": "John (Griffin Hall)",
+      "assignee": "Griffin Hall, LLC (pending entity formation)",
+      "drafted_date": "2026-05-23",
+      "filed_date": null,
+      "uspto_application_number": null,
+      "priority_date_reference": null,
+      "conversion_deadline": null,
+      "doc_path": "/patents/personal-ai-code-builder.txt",
+      "estimated_filing_cost_diy_usd": 300,
+      "estimated_filing_cost_attorney_usd": 1500,
+      "notes": "Implementation queued for Phase 2 (weeks 4-8). File provisional AFTER first working version ships so the specification can describe a real reduction-to-practice."
+    },
+    {
+      "id": "pp-action-bridge",
+      "title": "Action Bridge",
+      "novel_invention_summary": "A closing-stage tutorial mechanism that converts an abstract lesson conclusion into a concrete, time-bounded action the learner commits to in the same session, with a follow-up confirmation loop the system schedules without further user input.",
+      "status": "drafted",
+      "inventor": "John (Griffin Hall)",
+      "assignee": "Griffin Hall, LLC (pending entity formation)",
+      "drafted_date": "2026-05-23",
+      "filed_date": null,
+      "uspto_application_number": null,
+      "priority_date_reference": null,
+      "conversion_deadline": null,
+      "doc_path": "/patents/action-bridge.txt",
+      "estimated_filing_cost_diy_usd": 300,
+      "estimated_filing_cost_attorney_usd": 1500,
+      "notes": "Closes the Socratic loop into measurable real-world action. File provisional alongside Sokrates Frustration Engine — closely related claim set."
+    },
+    {
+      "id": "pp-educational-triangulation",
+      "title": "Educational Triangulation System",
+      "novel_invention_summary": "A multi-party AI tutoring architecture in which the AI tutor conducts a structured Socratic onboarding interview with the learner's parent(s) to elicit a structured family-values profile, and thereafter conditions the framing (analogies, tone, moral context, illustrative examples) of a constant classical-education curriculum on that profile, with both-parents conflict-resolution, iterative annual value refresh, and a real-time parent-invitation mechanism that lets a parent join an in-progress lesson dialogue as a third conversational party. Scope is strictly educational framing — safety, monitoring, and reporting are deliberately excluded pending attorney review.",
+      "status": "drafted",
+      "inventor": "John (Griffin Hall)",
+      "assignee": "Griffin Hall, LLC (pending entity formation)",
+      "drafted_date": "2026-05-23",
+      "filed_date": null,
+      "uspto_application_number": null,
+      "priority_date_reference": null,
+      "conversion_deadline": null,
+      "doc_path": "/patents/educational-triangulation.txt",
+      "estimated_filing_cost_diy_usd": 300,
+      "estimated_filing_cost_attorney_usd": 1500,
+      "notes": "Phase 2 Plus-tier cornerstone. Patent claims cover educational-framing mechanism only (parent-Socratic onboarding, values-conditioned lesson framing, three-party conversation, iterative refresh, both-parents protocol). Safety/notification/transcript-handling deliberately excluded — those touch legally exposed mandated-reporter / subpoena territory and need attorney sign-off before any IP claim. See the June 3 attorney questions."
+    }
+  ],
+  "trademarks": [
+    {
+      "id": "tm-griffin-hall",
+      "mark": "Griffin Hall",
+      "uspto_classes": [
+        9,
+        16,
+        41
+      ],
+      "registration_status": "not_filed",
+      "search_result": "clear",
+      "search_basis": "No federal registration for the exact phrase \"Griffin Hall\" surfaced in any indexed USPTO source for classes 9, 16, or 41 (2026-05-23 desk review). Common-law use exists as university building names; risk is examiner refusal based on similarity to other \"Griffin\" marks rather than the exact phrase being taken.",
+      "filed_date": null,
+      "serial_number": null,
+      "estimated_filing_cost_usd": 1050,
+      "estimated_attorney_cost_usd": 1500,
+      "priority": "high",
+      "notes": "File class 41 first ($350); add 9 and 16 if budget allows. Requires manual confirmation at https://tmsearch.uspto.gov before filing."
+    },
+    {
+      "id": "tm-sokrates",
+      "mark": "Sokrates",
+      "uspto_classes": [
+        9,
+        41
+      ],
+      "registration_status": "not_filed",
+      "search_result": "pending",
+      "search_basis": "Not in 2026-05-23 desk review. Greek-name common-law usage and Socrates-themed software products likely exist; full clearance required.",
+      "filed_date": null,
+      "serial_number": null,
+      "estimated_filing_cost_usd": 700,
+      "estimated_attorney_cost_usd": 1500,
+      "priority": "high",
+      "notes": "Stylized spelling \"Sokrates\" (with K) may improve distinctiveness vs. crowded \"Socrates\" namespace. Attorney clearance required."
+    },
+    {
+      "id": "tm-marshal-cassian",
+      "mark": "Marshal Cassian",
+      "uspto_classes": [
+        9,
+        16,
+        28,
+        41
+      ],
+      "registration_status": "not_filed",
+      "search_result": "clear",
+      "search_basis": "Cassian Andor (Star Wars character) is not federally TM'd by Disney. \"Marshal Cassian\" as a combined mark distinct enough to avoid confusion.",
+      "filed_date": null,
+      "serial_number": null,
+      "estimated_filing_cost_usd": 1400,
+      "estimated_attorney_cost_usd": null,
+      "priority": "medium",
+      "notes": "Lower risk in education context vs. entertainment."
+    },
+    {
+      "id": "tm-sage-aurelian",
+      "mark": "Sage Aurelian",
+      "uspto_classes": [
+        9,
+        16,
+        28,
+        41
+      ],
+      "registration_status": "not_filed",
+      "search_result": "clear",
+      "search_basis": "Aurelian is a rare term (Roman emperor name). No conflicting federal trademarks surfaced.",
+      "filed_date": null,
+      "serial_number": null,
+      "estimated_filing_cost_usd": 1400,
+      "estimated_attorney_cost_usd": null,
+      "priority": "medium",
+      "notes": "Cleanest of the five character names — highly distinctive."
+    },
+    {
+      "id": "tm-cartographer-mercator",
+      "mark": "Cartographer Mercator",
+      "uspto_classes": [
+        16,
+        28,
+        41
+      ],
+      "registration_status": "not_filed",
+      "search_result": "conflict",
+      "search_basis": "\"Mercator\" alone is heavily used in mapping/finance/software. Combined mark \"Cartographer Mercator\" should be distinguishable; avoid class 9 (software) due to existing Mercator software marks.",
+      "filed_date": null,
+      "serial_number": null,
+      "estimated_filing_cost_usd": 1050,
+      "estimated_attorney_cost_usd": null,
+      "priority": "low",
+      "notes": "Skip class 9. Attorney should refine the goods-and-services description to avoid software examiner."
+    },
+    {
+      "id": "tm-reckoner-atlas",
+      "mark": "Reckoner Atlas",
+      "uspto_classes": [
+        9,
+        16,
+        41
+      ],
+      "registration_status": "not_filed",
+      "search_result": "conflict",
+      "search_basis": "\"Atlas\" is among the most common brand words in education/publishing/games. Atlas Games (RPG publisher) almost certainly has class 28 marks.",
+      "filed_date": null,
+      "serial_number": null,
+      "estimated_filing_cost_usd": 1050,
+      "estimated_attorney_cost_usd": null,
+      "priority": "low",
+      "notes": "Skip class 28; file 9, 16, 41 only. Examiner may still cite Atlas marks."
+    },
+    {
+      "id": "tm-statesman-octavian",
+      "mark": "Statesman Octavian",
+      "uspto_classes": [
+        9,
+        16,
+        28,
+        41
+      ],
+      "registration_status": "not_filed",
+      "search_result": "conflict",
+      "search_basis": "Octavian is a Monotype-registered typeface in class 9. \"Statesman Octavian\" for educational content should be clear; class 9 may get a citation.",
+      "filed_date": null,
+      "serial_number": null,
+      "estimated_filing_cost_usd": 1400,
+      "estimated_attorney_cost_usd": null,
+      "priority": "medium",
+      "notes": "Coordinate class 9 narrowing with attorney."
+    },
+    {
+      "id": "tm-lions-hall",
+      "mark": "Lion's Hall",
+      "uspto_classes": [
+        41
+      ],
+      "registration_status": "not_filed",
+      "search_result": "clear",
+      "search_basis": "No federal registrations surfaced for \"Lion's Hall\" or \"Lions Hall\" in class 41. Distinctive two-word mark.",
+      "filed_date": null,
+      "serial_number": null,
+      "estimated_filing_cost_usd": 350,
+      "estimated_attorney_cost_usd": null,
+      "priority": "low",
+      "notes": "Future age-tier sub-brand reservation. File intent-to-use (Section 1B). Pick one punctuation variant — USPTO treats possessive/non-possessive as equivalent."
+    },
+    {
+      "id": "tm-parent-brand-tbd",
+      "mark": "Parent Brand (TBD)",
+      "uspto_classes": [],
+      "registration_status": "naming_in_progress",
+      "search_result": "n/a",
+      "search_basis": "Top four candidates (The Citadel, The Order, The Realm, The Academy) all blocked or too generic in 2026-05-23 desk review. Recommend a coined word, not a generic English noun.",
+      "filed_date": null,
+      "serial_number": null,
+      "estimated_filing_cost_usd": null,
+      "estimated_attorney_cost_usd": null,
+      "priority": "deferred",
+      "notes": "Naming exercise paused. Skip until a distinctive coined word is selected."
+    }
+  ],
+  "domains": [
+    {
+      "id": "dom-griffinhall-com",
+      "domain": "griffinhall.com",
+      "status": "taken",
+      "owner_note": "Appears to be a real-estate-related site (Scottsdale, AZ MLS).",
+      "registrar": null,
+      "renewal_date": null,
+      "cost_usd": null,
+      "acquisition_cost_estimate_usd_range": "500 - 5000+",
+      "priority": "critical",
+      "notes": "Acquisition target. Broker outreach or direct WHOIS contact."
+    },
+    {
+      "id": "dom-griffinhall-app",
+      "domain": "griffinhall.app",
+      "status": "available",
+      "owner_note": null,
+      "registrar": "Cloudflare Registrar",
+      "renewal_date": null,
+      "cost_usd": 14,
+      "priority": "critical",
+      "notes": "Flagship — register immediately."
+    },
+    {
+      "id": "dom-griffinhall-org",
+      "domain": "griffinhall.org",
+      "status": "available",
+      "owner_note": null,
+      "registrar": "Cloudflare Registrar",
+      "renewal_date": null,
+      "cost_usd": 11,
+      "priority": "critical",
+      "notes": "Defensive + non-profit option."
+    },
+    {
+      "id": "dom-griffinhall-net",
+      "domain": "griffinhall.net",
+      "status": "taken",
+      "owner_note": "Dormant hair-stylist site (2017 content).",
+      "registrar": null,
+      "renewal_date": null,
+      "cost_usd": null,
+      "acquisition_cost_estimate_usd_range": "100 - 1000",
+      "priority": "high",
+      "notes": "Polite outreach offer."
+    },
+    {
+      "id": "dom-griffinhall-co",
+      "domain": "griffinhall.co",
+      "status": "verify",
+      "owner_note": null,
+      "registrar": "Porkbun",
+      "renewal_date": null,
+      "cost_usd": 30,
+      "priority": "high",
+      "notes": "Verify at registrar before relying on."
+    },
+    {
+      "id": "dom-griffinhall-academy",
+      "domain": "griffinhall.academy",
+      "status": "verify",
+      "owner_note": null,
+      "registrar": "Porkbun",
+      "renewal_date": null,
+      "cost_usd": 28,
+      "priority": "high",
+      "notes": "Strong fallback for the academy product."
+    },
+    {
+      "id": "dom-thegriffinhall-com",
+      "domain": "thegriffinhall.com",
+      "status": "available",
+      "owner_note": null,
+      "registrar": "Cloudflare Registrar",
+      "renewal_date": null,
+      "cost_usd": 11,
+      "priority": "critical",
+      "notes": ".com fallback if griffinhall.com cannot be acquired."
+    },
+    {
+      "id": "dom-thegriffinhall-app",
+      "domain": "thegriffinhall.app",
+      "status": "available",
+      "owner_note": null,
+      "registrar": "Cloudflare Registrar",
+      "renewal_date": null,
+      "cost_usd": 14,
+      "priority": "high",
+      "notes": "Defensive companion."
+    },
+    {
+      "id": "dom-lionshall-com",
+      "domain": "lionshall.com",
+      "status": "available",
+      "owner_note": null,
+      "registrar": "Cloudflare Registrar",
+      "renewal_date": null,
+      "cost_usd": 11,
+      "priority": "medium",
+      "notes": "Future age-tier sub-brand reservation."
+    },
+    {
+      "id": "dom-lionshall-app",
+      "domain": "lionshall.app",
+      "status": "available",
+      "owner_note": null,
+      "registrar": "Cloudflare Registrar",
+      "renewal_date": null,
+      "cost_usd": 14,
+      "priority": "medium",
+      "notes": "Companion to lionshall.com."
+    },
+    {
+      "id": "dom-phoenixhall-com",
+      "domain": "phoenixhall.com",
+      "status": "verify",
+      "owner_note": null,
+      "registrar": "Cloudflare Registrar",
+      "renewal_date": null,
+      "cost_usd": 11,
+      "priority": "medium",
+      "notes": "Common venue/dorm name — verify carefully."
+    },
+    {
+      "id": "dom-theforge-com",
+      "domain": "theforge.com",
+      "status": "taken",
+      "owner_note": "Active site, premium single-word domain.",
+      "registrar": null,
+      "renewal_date": null,
+      "cost_usd": null,
+      "acquisition_cost_estimate_usd_range": "10000+",
+      "priority": "skip",
+      "notes": "Premium — skip."
+    },
+    {
+      "id": "dom-thecitadel-com",
+      "domain": "thecitadel.com",
+      "status": "taken",
+      "owner_note": "Active micro-MMO project.",
+      "registrar": null,
+      "renewal_date": null,
+      "cost_usd": null,
+      "acquisition_cost_estimate_usd_range": "5000 - 50000+",
+      "priority": "skip",
+      "notes": "TM risk + active commercial use."
+    },
+    {
+      "id": "dom-citadel-academy",
+      "domain": "citadel.academy",
+      "status": "taken",
+      "owner_note": "Active education platform.",
+      "registrar": null,
+      "renewal_date": null,
+      "cost_usd": null,
+      "acquisition_cost_estimate_usd_range": "5000 - 25000",
+      "priority": "skip",
+      "notes": "Direct competitor space."
+    }
+  ],
+  "trade_secrets": [
+    {
+      "id": "ts-sokrates-prompts",
+      "name": "Sokrates prompt-engineering vault",
+      "description": "Full system-prompt library for the multi-persona router (Marshal Cassian, Sage Aurelian, Cartographer Mercator, Reckoner Atlas, Statesman Octavian), including frustration-detection heuristics that are NOT included in the corresponding provisional patent claims.",
+      "protection_method": "Internal-only repository, NDA on all hires, no external publication."
+    },
+    {
+      "id": "ts-voice-tuning",
+      "name": "Voice tuning recipes",
+      "description": "ElevenLabs voice-ID selection + per-character prosody parameters; voice candidate test methodology in Marketing\\Griffin_voice_test.",
+      "protection_method": "Internal-only; voice IDs treated as production secrets."
+    },
+    {
+      "id": "ts-content-curation",
+      "name": "Content-curation editorial method",
+      "description": "The editorial decision tree used to pick which historical episodes / classical texts make the 30-lesson canon, including the diversity-vs-canon balance heuristic.",
+      "protection_method": "Internal editorial doc; never published with the lessons themselves."
+    },
+    {
+      "id": "ts-dad-network",
+      "name": "Dad-community network effects",
+      "description": "Outreach lists, dad-feedback channels, and the conversion playbook from dad-onboarding to kid-onboarding. Network value compounds with retention — not patentable but highly defensible.",
+      "protection_method": "CRM and outreach lists treated as confidential business records."
+    },
+    {
+      "id": "ts-arr-scoring",
+      "name": "ARR scoring algorithms",
+      "description": "The internal scoring weights used in the executive dashboard's acquisition-readiness and MRR projection endpoints (api/acquisition-readiness, api/mrr).",
+      "protection_method": "Server-side only; weights never exposed to the client."
+    },
+    {
+      "id": "ts-multi-bot-router",
+      "name": "Multi-persona AI router",
+      "description": "Routing logic that selects which Master persona answers a given prompt, including the fallback ladder when a persona returns low-confidence output.",
+      "protection_method": "Server-side only. Deliberately NOT filed as a patent — disclosure cost outweighs protection value for software routing logic."
+    }
+  ],
+  "attorney_handoff": {
+    "existing_filings": "None filed yet as of 2026-05-23. Four provisional patent applications drafted (see PATENTS section). Trademark and domain desk-research complete (see TRADEMARKS, DOMAINS).",
+    "open_questions": [
+      "Form a Pennsylvania LLC (\"Griffin Hall, LLC\" or equivalent) so the assignee on all filings is the entity, not the natural person. Without this, every IP asset attaches to John personally.",
+      "Confirm full legal name + residence address for the natural-person inventor declaration on each provisional.",
+      "Confirm clearance opinion strategy: independent clearance opinion per mark, or a single bundled review across the Griffin Hall + 5 character names?",
+      "International protection: should the Madrid Protocol be considered for any of these marks, or US-only Phase 1?",
+      "Parent-brand naming exercise: every short / generic candidate is blocked. Attorney input on whether to coin a distinctive word vs. proceed with Griffin Hall as the parent brand.",
+      "[For 2026-06-03 attorney meeting — Q1] In PA (and 49 other states), does the no-content-capture-on-restricted-topics approach (sex / alcohol / drugs / violence) eliminate edtech platform mandated-reporter exposure? Confirm the position that no stored content = no 'knowing' = no reporting duty.",
+      "[For 2026-06-03 attorney meeting — Q2] Draft Terms-of-Service language covering: (a) parent consent to AI tutoring of a minor; (b) explicit scope limits — knowledge exchange only, no counseling on restricted topics; (c) our no-counsel position on sex / alcohol / drugs / violence; (d) data retention rules per data type; (e) COPPA compliance; (f) what happens when the parent's phone notification triggers (handoff workflow, parent acknowledgment, no AI follow-up).",
+      "[For 2026-06-03 attorney meeting — Q3] Civil liability exposure when the AI has reason to know about possible abuse and does not report. What is the safe-harbor approach for an edtech platform that intentionally declines to capture restricted-topic content?",
+      "[For 2026-06-03 attorney meeting — Q4] Subpoena defense — what categories of data should we deliberately NOT capture in order to minimize subpoena exposure, while still satisfying parent-visibility and COPPA recordkeeping requirements?",
+      "[For 2026-06-03 attorney meeting — Q5] Both-parents protocol legal posture — when divorced or separated parents disagree on values inputs to the parent-values profile, who has decision-making authority? Does the answer vary by custody arrangement (sole legal vs. joint legal vs. shared)? What affirmation should the enrolling parent make at sign-up?",
+      "[For 2026-06-03 attorney meeting — Q6] Filing strategy — should we file all 5 provisional patents on the same day to minimize prior-art risk and establish a single shared priority date, or stagger to manage cash flow? What is the prior-art exposure between filing dates?",
+      "[For 2026-06-03 attorney meeting — Q7] Confirm the minimum-storage architecture (no server-side transcripts, AI-generated session summaries only, category-only logging for restricted-topic shutdowns, kid localStorage for short rolling continuity, Anthropic 30-day API retention) satisfies COPPA + GDPR + state privacy laws in PA + CA + NY + IL and minimizes subpoena/liability exposure. Draft TOS clauses that explicitly lock this storage architecture into our contract with families."
+    ],
+    "imminent_deadlines": [
+      "Sokrates Frustration Engine, Modern Bridge Generator, Action Bridge — file provisionals within 30 days (target 2026-06-22) to lock priority dates that are otherwise vulnerable to independent reduction-to-practice in a fast-moving AI-tutoring space.",
+      "12-month conversion deadlines will be set when each provisional files; track once USPTO confirmation numbers arrive."
+    ],
+    "recommended_next_steps": [
+      "Engage IP counsel for a bundled clearance opinion on Griffin Hall + Sokrates + the top three character marks (Sage Aurelian, Marshal Cassian, Statesman Octavian). Budget: $1,500.",
+      "File Griffin Hall (class 41) as the first USPTO trademark filing. Cost: $350 USPTO + attorney.",
+      "Acquire griffinhall.app, griffinhall.org, thegriffinhall.com immediately — $36 total, locks the digital footprint while filings proceed.",
+      "File the four provisional patents (Sokrates Frustration Engine, Modern Bridge Generator, Personal AI Code Builder, Action Bridge) once the LLC is formed and counsel has reviewed the drafts. Estimated total: $1,200 USPTO + $6,000 attorney.",
+      "Add a written IP-assignment agreement to all current and future contractor / employee contracts so any code, content, or character bibles produced for Griffin Hall are owned by the LLC."
+    ],
+    "estimated_annual_ip_budget_current_trajectory_usd": 12000,
+    "budget_breakdown": [
+      {
+        "category": "Provisional patents (4) — filing + drafting attorney",
+        "usd": 7200
+      },
+      {
+        "category": "Trademark filings (Griffin Hall + 5 character marks + Lion's Hall) — USPTO + attorney",
+        "usd": 4500
+      },
+      {
+        "category": "Domain registrations + renewals — year 1",
+        "usd": 150
+      },
+      {
+        "category": "Office-action responses (reserve)",
+        "usd": 1500
+      }
+    ]
+  },
+  "changelog": [
+    {
+      "date": "2026-05-23",
+      "actor": "Claude Code (dashboard agent)",
+      "change": "Initial live IP brief generated. Seeded 4 provisional patents, 10 trademark records, 14 domain records, 6 trade-secret records, attorney handoff section, and changelog. Data sourced from /api/legal-status CATALOG, Griffin Hall Legal/trademark_research_2026-05-23.json, and Griffin Hall Legal/domain_availability_2026-05-23.json."
+    },
+    {
+      "date": "2026-05-23",
+      "actor": "Claude (Cowork)",
+      "change": "Added Patent #5 (Educational Triangulation System — Phase 2 Plus-tier parent-onboarding + values-conditioned lesson framing; educational-framing scope only). Appended six attorney questions to be discussed at the 2026-06-03 attorney meeting (Q1 mandated-reporter exposure, Q2 TOS language, Q3 civil liability for non-reporting, Q4 subpoena minimization, Q5 both-parents authority, Q6 same-day filing of all 5 provisionals)."
+    },
+    {
+      "date": "2026-05-23",
+      "actor": "Claude (Cowork)",
+      "change": "Added Q7 (data architecture) + Data Architecture section. Decision locked: minimum storage, no server-side transcripts, AI summaries only."
+    }
+  ],
+  "_meta": {
+    "future_agent_instructions": "This file is the canonical live source for /legal. To append a new entry: edit the relevant array, add a new object with a unique `id`, commit + push to main, then redeploy with `vercel --prod --yes`. Always append a `changelog` entry describing what changed and who made it. Do NOT delete existing entries — change their `status` instead (e.g. an abandoned patent becomes status:'abandoned'). The schema is intentionally additive: new fields on existing objects are fine; renaming fields requires bumping `schema_version` and updating legal.html.",
+    "last_updated": "2026-05-24T01:36:02Z",
+    "last_modified": "2026-05-23"
+  },
+  "data_architecture": {
+    "title": "Data Architecture (Minimum Storage)",
+    "lead": "A deliberate architectural decision presented for attorney validation. Storing the minimum data possible reduces COPPA/GDPR exposure, shrinks the subpoena surface area, and limits liability if any single store is compromised.",
+    "principle": {
+      "headline": "Store the minimum data possible.",
+      "rationale": "Every byte we retain is a byte that can be subpoenaed, breached, or weaponized in a custody dispute. The architecture below is designed to satisfy parent-visibility and pedagogical-continuity requirements with the smallest persistent footprint."
+    },
+    "what_we_store": [
+      {
+        "tier": "Server-side (Griffin Hall infrastructure)",
+        "stored": "AI-generated session summaries (narrative recap of what the kid learned and how it went). Category-only flags for any restricted-topic shutdown event (e.g. \"sex / alcohol / drugs / violence — session paused, parent notified\"). Parent-values profile and family metadata.",
+        "not_stored": "No raw transcripts. No verbatim user messages. No verbatim model responses. No transcript fragments of restricted-topic exchanges — category label only."
+      },
+      {
+        "tier": "Browser (kid's device, localStorage)",
+        "stored": "Short rolling continuity buffer (the last few exchanges, used so the AI can stay coherent inside a single sitting). Cleared aggressively; not synced to the server.",
+        "not_stored": "No long-term history. Nothing the kid couldn't clear by clearing site data."
+      },
+      {
+        "tier": "Anthropic API",
+        "stored": "Request/response content passes through Anthropic and is retained by Anthropic under the standard API default of up to 30 days for trust-and-safety purposes only.",
+        "not_stored": "Griffin Hall does not opt in to any longer-retention Anthropic program and keeps no separate copy of the API exchange beyond the in-flight call."
+      }
+    ],
+    "parent_audit_dashboard": {
+      "purpose": "Give parents real, useful oversight without manufacturing a transcript archive that doesn't otherwise exist.",
+      "parents_see": [
+        "AI-generated narrative summary of each session — what was covered, how the kid engaged, what the parent might follow up on.",
+        "Restricted-topic shutdown events as category-only flags with timestamp (e.g. \"violence — 2026-06-15 14:22 — session paused, you were notified\").",
+        "Cumulative curriculum progress.",
+        "The parent-values profile they themselves authored, with edit history."
+      ],
+      "parents_do_not_see": [
+        "Verbatim transcripts of their child's conversations — they do not exist on Griffin Hall servers.",
+        "The content of restricted-topic exchanges — only the category and timestamp.",
+        "The short rolling continuity buffer in the kid's browser (kid-local, ephemeral)."
+      ]
+    },
+    "tos_language_implications": {
+      "context": "The TOS must explicitly lock this architecture into the family's contract with Griffin Hall, so that what we will and will not retain is a contractual term — not a discretionary policy that could be quietly weakened later.",
+      "required_disclosures": [
+        "Disclosure 1 — No server-side transcripts: Griffin Hall does not store verbatim transcripts of tutoring sessions on its servers. Only AI-generated narrative summaries are retained.",
+        "Disclosure 2 — Category-only shutdown logging: When a restricted-topic shutdown occurs, Griffin Hall logs the category and timestamp only. The content of the exchange is not captured or retained.",
+        "Disclosure 3 — Kid-local short-term buffer: A short rolling continuity buffer is stored in the kid's browser (localStorage) to maintain coherence within a single session. It is not synced to Griffin Hall servers and is cleared aggressively.",
+        "Disclosure 4 — Third-party API retention: Conversational content passes through the Anthropic API, which under default API terms is retained by Anthropic for up to 30 days for trust-and-safety purposes only. Griffin Hall does not opt in to longer-retention programs and retains no separate copy."
+      ]
+    },
+    "tradeoffs_accepted": [
+      "No cross-session memory of conversational detail: the AI cannot recall last week's exact phrasing — only summarized takeaways. Pedagogical continuity is preserved at the summary level, not the verbatim level.",
+      "Parents cannot read “what my kid actually said” transcripts after the fact, because those transcripts do not exist. The parent-visibility product is the summary plus shutdown flags, not a wiretap.",
+      "Restricted-topic forensic detail is unrecoverable: if a parent or investigator later wants to know exactly what was said in a shutdown event, Griffin Hall cannot produce it — by design.",
+      "Short-term continuity depends on the kid's browser: if the kid clears site data mid-session, the AI loses the rolling buffer. Accepted as the cost of not maintaining a server-side mirror."
+    ],
+    "attorney_ask": "Validate that this minimum-storage architecture satisfies COPPA, GDPR, and state privacy laws in PA, CA, NY, and IL, and represents the strongest available defensive posture against subpoena and civil-liability exposure. Then draft TOS clauses that lock the four disclosures above into the family contract."
+  }
+}

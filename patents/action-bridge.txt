@@ -1,0 +1,76 @@
+PROVISIONAL PATENT APPLICATION (DRAFT)
+
+Title: ACTION BRIDGE
+       A Closing-Stage Tutorial Mechanism that Converts an Abstract
+       Lesson Conclusion into a Concrete, Time-Bounded Learner Action
+       with an Automatically Scheduled Follow-Up Confirmation Loop
+
+Inventor: John (Griffin Hall)
+Priority Date: 2026-05-23
+Live Implementation: griffin-hall.vercel.app
+Drafting Status: STARTER DRAFT — review with IP counsel before USPTO submission
+
+================================================================
+1. FIELD OF THE INVENTION
+================================================================
+The invention relates to computer-implemented tutoring systems, and
+more particularly to a closing-stage mechanism by which an abstract
+pedagogical conclusion presented to a learner is converted, within
+the same interactive session, into a specific, time-bounded, real-
+world action the learner commits to, AND to an automatically
+scheduled follow-up sub-session in which the system confirms whether
+the action was performed and adapts subsequent instruction
+accordingly.
+
+================================================================
+2. BACKGROUND
+================================================================
+Conventional tutoring systems terminate a session at the point of
+demonstrated comprehension. They do not bridge from comprehension to
+behavior, and they do not loop back to verify whether the conclusion
+of the lesson was translated into real-world action. As a result,
+classical Socratic and didactic methods that depend on doing — not
+merely knowing — degrade when implemented as software.
+
+================================================================
+3. SUMMARY OF THE INVENTION
+================================================================
+The invention provides a system and method comprising:
+
+  (a) A lesson-conclusion ingestion stage that receives the abstract
+      conclusion of a tutoring session along with metadata
+      identifying admissible action domains for the learner.
+
+  (b) An action-elicitation stage that prompts the learner, in
+      natural language, to commit to a specific, time-bounded action
+      that operationalizes the lesson conclusion within the next
+      bounded interval.
+
+  (c) A commitment-capture stage that records the action, its
+      deadline, and the learner's stated intent in a verifiable form
+      suitable for subsequent confirmation.
+
+  (d) A follow-up scheduling stage that, without further user input,
+      enqueues a follow-up sub-session at or shortly after the
+      action's deadline, parameterized by the captured commitment.
+
+  (e) A confirmation-and-adapt stage that, on follow-up, elicits a
+      truthful self-report from the learner, classifies the report
+      as completed / partial / not-completed, and adjusts the next
+      lesson's framing and difficulty accordingly.
+
+================================================================
+4. CLAIMS (PLACEHOLDER — TO BE DRAFTED WITH COUNSEL)
+================================================================
+Independent claims to the closing-stage mechanism as a whole and to
+the follow-up sub-session triggered without further user input. Closely
+related to Sokrates Frustration-Detection Question Engine — coordinate
+claim scope.
+
+================================================================
+5. NOTES FOR COUNSEL
+================================================================
+- File alongside the Sokrates Frustration-Detection provisional;
+  the two together form a coherent claim set on the affective-and-
+  behavioral closure of a Socratic tutoring session.
+- Assignee should be Griffin Hall, LLC (pending entity formation).

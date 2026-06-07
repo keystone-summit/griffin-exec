@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.local
+.vercel
+.DS_Store
+.repo-payload.json
+deploy_log.txt
+.env*.local

@@ -1,0 +1,69 @@
+PROVISIONAL PATENT APPLICATION (DRAFT)
+
+Title: PERSONAL AI CODE BUILDER
+       A Child-Safe Code-Authoring Assistant with Curriculum-Gated
+       Language Constructs
+
+Inventor: John (Griffin Hall)
+Priority Date: 2026-05-23
+Live Implementation: queued — Phase 2 (weeks 4-8)
+Drafting Status: STARTER DRAFT — review with IP counsel before USPTO submission
+
+================================================================
+1. FIELD OF THE INVENTION
+================================================================
+The invention relates to interactive code-authoring assistants
+intended for child users, and more particularly to a method by which
+the set of language constructs the assistant is permitted to emit
+into the learner's program is bounded by a curriculum-graph keyed to
+the learner's developmental stage, rather than by the full
+expressive grammar of the underlying language.
+
+================================================================
+2. BACKGROUND
+================================================================
+General-purpose AI coding assistants emit any valid construct in the
+target language. When used by child learners, this produces programs
+the learner cannot read, modify, or reason about — eliminating the
+educational value of writing the program in the first place. No
+existing system constrains the assistant's grammar by a per-learner
+curriculum graph.
+
+================================================================
+3. SUMMARY OF THE INVENTION
+================================================================
+The invention provides a system and method comprising:
+
+  (a) A curriculum-graph store mapping language constructs (lexical,
+      syntactic, semantic) to developmental stages.
+
+  (b) A learner-state store recording which constructs the learner
+      has been introduced to and demonstrated comprehension of.
+
+  (c) A construct-gating layer interposed between the AI code
+      generator and the program emitted to the learner, which
+      rewrites or rejects any emitted token that lies outside the
+      learner's current admissible-construct set.
+
+  (d) A scaffolding stage that, when the natural-language request
+      would require a not-yet-admissible construct, substitutes a
+      pedagogically appropriate simpler construct AND queues an
+      introduction-of-new-construct micro-lesson for the next
+      session.
+
+================================================================
+4. CLAIMS (PLACEHOLDER — TO BE DRAFTED WITH COUNSEL)
+================================================================
+Independent and dependent claims to be drafted by IP counsel from the
+above summary. Working implementation will be referenced as the
+reduction-to-practice once Phase 2 ships.
+
+================================================================
+5. NOTES FOR COUNSEL
+================================================================
+- File this provisional ONLY AFTER the first working version ships,
+  so the specification can describe a real reduction-to-practice.
+- Closely related to the Sokrates Frustration-Detection Question
+  Engine and Action Bridge provisionals — coordinate claim scope to
+  avoid double-patenting issues.
+- Assignee should be Griffin Hall, LLC (pending entity formation).

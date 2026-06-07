@@ -1,0 +1,97 @@
+PROVISIONAL PATENT APPLICATION (DRAFT)
+
+Title: MODERN BRIDGE GENERATOR
+       A Method for Politically-Neutral Concept Mapping Between
+       Classical Source Material and Contemporary Learner Context
+
+Inventor: John (Griffin Hall)
+Priority Date: 2026-05-23
+Live Implementation: Sokrates AI (griffin-hall.vercel.app)
+Drafting Status: STARTER DRAFT — review with IP counsel before USPTO submission
+
+================================================================
+1. FIELD OF THE INVENTION
+================================================================
+The invention relates to computer-implemented systems for
+generating analogies and bridge-explanations that map concepts
+from a classical or historical source text into a contemporary
+example, with a constraint mechanism that excludes politically-
+charged contemporary referents from the candidate analogy pool.
+
+================================================================
+2. BACKGROUND
+================================================================
+Large-language-model tutoring systems, when asked to "explain X
+to a modern teenager," routinely produce analogies that draw on
+contemporary political figures, partisan controversies, or
+identity-coded examples. In K-12 and family-facing deployments
+this is unacceptable: it injects partisan content into otherwise
+neutral pedagogical material and exposes the operator to parental
+and platform-policy risk.
+
+Existing safety layers operate as POST-HOC filters: the model
+generates a politically-charged analogy and a moderation classifier
+either passes or blocks it. This produces high false-block rates
+and frequent visible refusals, both of which degrade the learning
+experience.
+
+================================================================
+3. SUMMARY OF THE INVENTION
+================================================================
+The invention provides a method comprising:
+
+  (a) A source-concept extraction stage that identifies the
+      pedagogical concept(s) carried by a passage of classical
+      source material;
+
+  (b) A candidate-pool restriction stage that constructs the
+      analogy candidate pool a priori from a curated, politically-
+      neutral referent set (e.g., sports, weather, cooking,
+      common technology, well-known fiction, household economics)
+      and explicitly EXCLUDES referents drawn from configured
+      sensitive-domain registries (electoral politics, named
+      contemporary politicians, partisan media outlets, currently-
+      active social controversies);
+
+  (c) A generation stage that constructs the bridge-explanation
+      drawing ONLY from the restricted candidate pool, such that
+      the politically-charged candidate is never sampled, never
+      ranked, and never reaches a downstream moderation filter;
+
+  (d) A freshness stage that periodically updates the sensitive-
+      domain registry from a configured source so that referents
+      newly-charged by current events (e.g., a previously-neutral
+      celebrity who has entered political life) are demoted from
+      the candidate pool without redeploying the model.
+
+================================================================
+4. NOVELTY STATEMENT
+================================================================
+What is novel is the relocation of political-neutrality enforcement
+from POST-HOC moderation to A PRIORI candidate-pool restriction,
+in combination with a dynamically-updated sensitive-domain
+registry that allows the neutral-referent surface to track current
+events without model retraining. The combination produces analogies
+that are pedagogically rich while never surfacing the politically-
+charged candidate at any stage of the pipeline.
+
+================================================================
+5. CLAIMS (PROVISIONAL SKETCH — NON-LIMITING)
+================================================================
+A computer-implemented method for generating pedagogical analogies
+from classical source material, comprising: extracting a concept
+from said source material; constructing an analogy-candidate pool
+from a curated neutral-referent set with explicit exclusion of
+referents present in a configured sensitive-domain registry;
+generating a bridge-explanation drawn solely from said restricted
+pool; and periodically updating said sensitive-domain registry
+from an external source without retraining an underlying language
+model.
+
+================================================================
+END OF STARTER DRAFT
+================================================================
+This file is committed to the Griffin Exec Dashboard for review
+access only. It is NOT a filed patent application. File the
+provisional with USPTO within 30 days of the priority date to
+lock the date and obtain "Patent Pending" status.

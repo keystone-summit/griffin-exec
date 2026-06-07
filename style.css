@@ -1,0 +1,153 @@
+/* Griffin Hall Executive Dashboard — heraldic palette tweaks on top of Tailwind */
+
+:root {
+  --navy:      #1a2942;
+  --navy-2:    #0f1b30;
+  --gold:      #c9a44c;
+  --gold-dim:  #8c7232;
+  --parchment: #f4ecd8;
+  --crimson:   #9b2226;
+  --stone:     #3a3a3a;
+}
+
+html, body { background: var(--parchment); }
+
+/* Hierarchy nodes */
+.hall-node {
+  position: relative;
+  background: #ffffff;
+  border: 2px solid var(--navy);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 600;
+  color: var(--navy);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 180px;
+  justify-content: center;
+  box-shadow: 0 4px 12px -6px rgba(26,41,66,0.25);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.hall-node.parent {
+  background: var(--navy);
+  color: var(--gold);
+  border-color: var(--gold);
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  padding: 14px 22px;
+}
+.hall-node.active {
+  border-color: #2f7a3e;
+  box-shadow: 0 0 0 3px rgba(47,122,62,0.15), 0 4px 12px -6px rgba(26,41,66,0.25);
+}
+.hall-node.future {
+  opacity: 0.45;
+  border-style: dashed;
+  cursor: not-allowed;
+  background: #faf6ea;
+}
+.hall-node.sokrates {
+  background: #fff8e6;
+  border-color: var(--gold);
+  color: var(--navy);
+}
+.hall-node:not(.future):hover { transform: translateY(-1px); }
+.hall-node.selected {
+  background: var(--gold);
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+/* Connector lines for hierarchy */
+.tree-line {
+  background: var(--navy);
+  opacity: 0.35;
+}
+
+/* Phase pill */
+.phase-pill {
+  border: 2px solid var(--navy);
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-weight: 600;
+  color: var(--navy);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+.phase-pill:hover { transform: translateY(-1px); }
+.phase-pill.done   { background: #e8f3ea; border-color: #2f7a3e; color: #1d4a26; }
+.phase-pill.active { background: var(--gold); border-color: var(--navy); color: var(--navy); }
+.phase-pill.queued { opacity: 0.65; border-style: dashed; }
+.phase-pill.selected { box-shadow: 0 0 0 3px rgba(201,164,76,0.5); }
+
+/* Progress bars */
+.bar-outer {
+  width: 100%;
+  height: 8px;
+  background: rgba(26,41,66,0.12);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.bar-inner {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold-dim), var(--gold));
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+/* Status dots */
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 999px; }
+.dot.green  { background: #2f7a3e; box-shadow: 0 0 6px rgba(47,122,62,0.55); }
+.dot.yellow { background: #c98a1c; box-shadow: 0 0 6px rgba(201,138,28,0.55); }
+.dot.red    { background: var(--crimson); box-shadow: 0 0 6px rgba(155,34,38,0.55); }
+.dot.grey   { background: #888; }
+
+/* Card */
+.card {
+  background: #fff;
+  border: 1px solid rgba(26,41,66,0.12);
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 4px 14px -8px rgba(26,41,66,0.25);
+}
+
+/* Goal milestone — gold border highlight for headline subscriber targets */
+.goal-milestone {
+  border: 2px solid var(--gold);
+  background: linear-gradient(180deg, #fffaec 0%, #ffffff 60%);
+  box-shadow: 0 0 0 3px rgba(201,164,76,0.18), 0 6px 18px -8px rgba(140,114,50,0.35);
+  position: relative;
+}
+.goal-milestone::before {
+  content: 'MILESTONE';
+  position: absolute;
+  top: -9px;
+  right: 10px;
+  background: var(--gold);
+  color: var(--navy);
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+/* Heatmap grid */
+.heat-cell {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 4px;
+  background: rgba(26,41,66,0.08);
+}
+
+@media (max-width: 640px) {
+  .hall-node { min-width: 150px; font-size: 0.85rem; padding: 8px 10px; }
+  .hall-node.parent { font-size: 0.78rem; padding: 10px 14px; }
+}

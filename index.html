@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Griffin Hall — Executive Dashboard</title>
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><text y='52' font-size='52'>&#129538;</text></svg>" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:      '#1a2942',
+            'navy-2':  '#0f1b30',
+            gold:      '#c9a44c',
+            'gold-dim':'#8c7232',
+            parchment: '#f4ecd8',
+            crimson:   '#9b2226',
+            stone:     '#3a3a3a'
+          },
+          fontFamily: {
+            heraldic: ['Cinzel', 'Trajan', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            crest: '0 8px 24px -8px rgba(26,41,66,0.45), 0 2px 4px rgba(0,0,0,0.08)'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="font-body bg-parchment text-navy min-h-screen">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="bg-navy text-parchment border-b-4 border-gold">
+    <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full bg-gold/15 border-2 border-gold flex items-center justify-center text-2xl shadow-crest">&#129538;</div>
+        <div>
+          <h1 class="font-heraldic text-2xl tracking-wider text-gold">GRIFFIN HALL</h1>
+          <p class="text-xs uppercase tracking-[0.25em] text-parchment/70">Executive Dashboard</p>
+        </div>
+      </div>
+      <a href="https://griffin-hall.vercel.app" target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gold text-navy font-heraldic tracking-wider text-sm shadow-crest border-2 border-gold-dim hover:bg-parchment hover:text-navy-2 transition-colors">
+        <span class="text-lg">&#128737;</span>
+        <span>OPEN GRIFFIN HALL</span>
+        <span class="text-xs opacity-80">&#8599;</span>
+      </a>
+      <div class="text-right text-xs text-parchment/70 leading-tight">
+        <div id="hdr-last-refresh">Loading&hellip;</div>
+        <div class="mt-1">
+          <a href="https://github.com/bullet05887/griffin-hall" target="_blank" rel="noopener" class="text-gold/90 hover:text-gold underline-offset-2 hover:underline">kid-app repo &#8599;</a>
+          <span class="mx-2 text-parchment/40">|</span>
+          <a href="https://github.com/bullet05887/griffin-exec-dashboard" target="_blank" rel="noopener" class="text-gold/90 hover:text-gold underline-offset-2 hover:underline">this dashboard &#8599;</a>
+          <span class="mx-2 text-parchment/40">|</span>
+          <a href="/settings" class="text-gold/90 hover:text-gold underline-offset-2 hover:underline">&#128274; Change PIN</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-6 space-y-8">
+
+    <!-- ===================== 0. GRIFFIN HALL QUICK LINKS ===================== -->
+    <section id="sec-quicklinks" class="bg-white rounded-xl shadow-crest border border-navy/10 overflow-hidden">
+      <div class="px-5 py-3 border-b border-navy/10 flex items-center justify-between">
+        <h2 class="font-heraldic text-lg text-navy tracking-wide">&#10070; Griffin Hall Quick Links</h2>
+        <p class="text-xs text-stone/60">One-click access to every Phase 2A surface.</p>
+      </div>
+      <div class="p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+        <!-- Card 1: Open Griffin Hall App -->
+        <a href="https://griffin-hall.vercel.app" target="_blank" rel="noopener"
+           class="group flex flex-col gap-2 p-4 rounded-lg bg-parchment/40 border-2 border-gold/40 hover:border-gold hover:bg-parchment transition-colors shadow-crest">
+          <div class="flex items-center gap-2">
+            <span class="text-2xl">&#128737;</span>
+            <span class="font-heraldic text-sm text-navy tracking-wide">Open Griffin Hall App</span>
+          </div>
+          <p class="text-xs text-stone/70 flex-1">The kid app &mdash; live experience for guardians and students.</p>
+          <span class="inline-flex items-center justify-center gap-1 mt-2 px-3 py-1.5 rounded bg-gold text-navy font-heraldic tracking-wider text-xs border-2 border-gold-dim group-hover:bg-navy group-hover:text-parchment transition-colors">
+            Visit &#8599;
+          </span>
+        </a>
+
+        <!-- Card 2: Admin -->
+        <a href="https://griffin-hall.vercel.app/admin" target="_blank" rel="noopener"
+           class="group flex flex-col gap-2 p-4 rounded-lg bg-parchment/40 border-2 border-gold/40 hover:border-gold hover:bg-parchment transition-colors shadow-crest">
+          <div class="flex items-center gap-2">
+            <span class="text-2xl">&#128273;</span>
+            <span class="font-heraldic text-sm text-navy tracking-wide">Admin &mdash; Beta Codes</span>
+          </div>
+          <p class="text-xs text-stone/70 flex-1">Manage invite codes (PIN: <span class="font-mono font-bold text-navy">271828</span>).</p>
+          <span class="inline-flex items-center justify-center gap-1 mt-2 px-3 py-1.5 rounded bg-gold text-navy font-heraldic tracking-wider text-xs border-2 border-gold-dim group-hover:bg-navy group-hover:text-parchment transition-colors">
+            Manage &#8599;
+          </span>
+        </a>
+
+        <!-- Card 3: Preview Landing -->
+        <a href="https://griffin-hall.vercel.app?preview=1" target="_blank" rel="noopener"
+           class="group flex flex-col gap-2 p-4 rounded-lg bg-parchment/40 border-2 border-gold/40 hover:border-gold hover:bg-parchment transition-colors shadow-crest">
+          <div class="flex items-center gap-2">
+            <span class="text-2xl">&#128065;</span>
+            <span class="font-heraldic text-sm text-navy tracking-wide">Preview Landing Page</span>
+          </div>
+          <p class="text-xs text-stone/70 flex-1">Open in incognito to see what visitors see.</p>
+          <span class="inline-flex items-center justify-center gap-1 mt-2 px-3 py-1.5 rounded bg-gold text-navy font-heraldic tracking-wider text-xs border-2 border-gold-dim group-hover:bg-navy group-hover:text-parchment transition-colors">
+            Preview &#8599;
+          </span>
+        </a>
+
+        <!-- Card 4: Logout / Reset -->
+        <a href="https://griffin-hall.vercel.app/api/access/logout" target="_blank" rel="noopener"
+           class="group flex flex-col gap-2 p-4 rounded-lg bg-parchment/40 border-2 border-gold/40 hover:border-gold hover:bg-parchment transition-colors shadow-crest">
+          <div class="flex items-center gap-2">
+            <span class="text-2xl">&#128682;</span>
+            <span class="font-heraldic text-sm text-navy tracking-wide">Logout / Reset Session</span>
+          </div>
+          <p class="text-xs text-stone/70 flex-1">Clears your access cookie so you see the landing page again.</p>
+          <span class="inline-flex items-center justify-center gap-1 mt-2 px-3 py-1.5 rounded bg-gold text-navy font-heraldic tracking-wider text-xs border-2 border-gold-dim group-hover:bg-navy group-hover:text-parchment transition-colors">
+            Reset &#8599;
+          </span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ===================== 1. HIERARCHY VISUAL ===================== -->
+    <section id="sec-hierarchy" class="bg-white rounded-xl shadow-crest border border-navy/10 overflow-hidden">
+      <div class="px-5 py-3 border-b border-navy/10 flex items-center justify-between">
+        <h2 class="font-heraldic text-lg text-navy tracking-wide">1 &middot; The Realm</h2>
+        <p class="text-xs text-stone/60">Click a Hall node to expand its 6 lessons.</p>
+      </div>
+      <div id="hierarchy-canvas" class="p-5"></div>
+      <div id="hierarchy-detail" class="hidden border-t border-navy/10 bg-parchment/40 px-5 py-4"></div>
+    </section>
+
+    <!-- ===================== 2. LEARNING SCIENCE RESEARCH ===================== -->
+    <section id="sec-learning-science" class="bg-white rounded-xl shadow-crest border border-navy/10 overflow-hidden">
+      <div class="px-5 py-3 border-b border-navy/10 flex items-center justify-between gap-3">
+        <div>
+          <h2 class="font-heraldic text-lg text-navy tracking-wide">2 &middot; Learning Science Research</h2>
+          <p class="text-xs text-stone/60 mt-0.5">Evidence behind how Griffin Hall lessons are designed (ages 10&ndash;14).</p>
+        </div>
+        <a href="https://github.com/bullet05887/griffin-exec-dashboard/blob/main/research/kids_attention_10_14.md"
+           target="_blank" rel="noopener"
+           class="text-xs px-3 py-1.5 rounded bg-navy text-parchment hover:bg-navy-2 transition whitespace-nowrap">
+          &#128218; Read full research &rarr;
+        </a>
+      </div>
+      <div class="p-5">
+        <ol class="space-y-3 list-decimal list-inside marker:text-gold marker:font-heraldic">
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">~6 minutes is the sweet spot for a single narrated segment.</span>
+            <span class="text-stone">Engagement peaked at 6 min in an analysis of 6.9M edX video sessions; videos &gt;12 min held attention only ~3 min.</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Guo, Kim &amp; Rubin, 2014, MIT/edX (ACM L@S)</div>
+          </li>
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">Pair narration with relevant visuals &mdash; never text-only.</span>
+            <span class="text-stone">Verbal and visual working memory are separate channels; using both nearly doubles deep-learning outcomes (multimedia principle).</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Mayer, "Multimedia Learning," Cambridge 2nd ed., 2009</div>
+          </li>
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">Narrate the visuals &mdash; don't duplicate with on-screen text.</span>
+            <span class="text-stone">Captions that repeat the audio actually hurt comprehension by splitting the visual channel (redundancy + modality principles).</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Mayer, 2009 (Cambridge)</div>
+          </li>
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">Conversational "you &amp; me" tone beats formal tone &mdash; massively.</span>
+            <span class="text-stone">Median effect size <em>d = 1.11</em> across 11 experiments &mdash; one of the largest in the entire multimedia-learning literature.</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Mayer, 2009, Ch. 13 (personalization principle)</div>
+          </li>
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">Strip extraneous load &mdash; working memory is the bottleneck.</span>
+            <span class="text-stone">Background music, decorative animation, and "fun but irrelevant" visuals burn the cognitive budget kids need for the actual concept.</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Sweller, 1988 (Cognitive Load Theory)</div>
+          </li>
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">Active learning lifts performance by ~0.47 SD over passive lecture.</span>
+            <span class="text-stone">Meta-analysis of 225 STEM studies &mdash; doing-something every few minutes cut failure rates nearly in half.</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Freeman et al., 2014, PNAS</div>
+          </li>
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">Open with a knowable gap, not a vague mystery.</span>
+            <span class="text-stone">Curiosity ignites when a kid sees a specific thing they don't know but could know in 5 minutes. ("Why was Socrates killed for one question?" beats "Let's explore ancient Greece.")</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Loewenstein, 1994, Psychological Bulletin (info-gap theory)</div>
+          </li>
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">Brief mid-lesson recall quizzes lift retention by a full letter grade.</span>
+            <span class="text-stone">Low-stakes "type one sentence" or "what just happened?" prompts in real middle-school classrooms produced ~1 grade-level gain.</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Roediger, Agarwal, McDaniel &amp; McDermott, 2011, J. Exp. Psych: Applied</div>
+          </li>
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">Real choice (autonomy) boosts engagement, motivation, AND test scores.</span>
+            <span class="text-stone">When kids picked their homework, they reported more intrinsic motivation, completed more, and scored higher. Self-determination theory: autonomy + competence + relatedness.</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Patall, Cooper &amp; Wynn, 2010; Ryan &amp; Deci, 2020</div>
+          </li>
+
+          <li class="leading-snug">
+            <span class="font-semibold text-navy">"Learning styles" is a myth &mdash; but multimodal lessons help every kid.</span>
+            <span class="text-stone">Sorting kids as "visual learners" or "auditory learners" has no empirical support. The right move: layer modalities (voice + visual + interaction) for every kid.</span>
+            <div class="text-[11px] text-stone/60 mt-0.5">Pashler, McDaniel, Rohrer &amp; Bjork, 2008, Psychological Science in the Public Interest</div>
+          </li>
+
+        </ol>
+
+        <div class="mt-5 p-4 rounded-lg bg-parchment/40 border border-gold/30">
+          <h3 class="font-heraldic text-sm text-navy tracking-wide mb-2">&#10070; Top 3 tactics for Griffin Hall</h3>
+          <ul class="text-sm text-stone space-y-1.5">
+            <li><span class="font-semibold text-navy">1.</span> Cap any narrated segment at ~6 min, then break for interaction (quiz, choice, drag-drop).</li>
+            <li><span class="font-semibold text-navy">2.</span> Audit narration scripts for "you / we / let's" tone &mdash; the single highest-impact lever in the literature.</li>
+            <li><span class="font-semibold text-navy">3.</span> Open each lesson with a <em>specific knowable gap</em>, not a vague mystery; end each segment with a 30-second recall prompt.</li>
+          </ul>
+        </div>
+
+        <div class="mt-3 p-4 rounded-lg bg-crimson/5 border border-crimson/30">
+          <h3 class="font-heraldic text-sm text-crimson tracking-wide mb-2">&#9888; Anti-patterns to avoid</h3>
+          <ul class="text-sm text-stone space-y-1.5">
+            <li><span class="font-semibold text-crimson">&times;</span> Stacking music + on-screen text + narration + busy animation (cognitive overload).</li>
+            <li><span class="font-semibold text-crimson">&times;</span> Narrated segments over ~6 min without an interaction break.</li>
+            <li><span class="font-semibold text-crimson">&times;</span> Condescending or "teacher-y" tone &mdash; tweens detect it and shut down.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. PHASE ROADMAP ===================== -->
+    <section id="sec-roadmap" class="bg-white rounded-xl shadow-crest border border-navy/10 overflow-hidden">
+      <div class="px-5 py-3 border-b border-navy/10 flex items-center justify-between">
+        <h2 class="font-heraldic text-lg text-navy tracking-wide">3 &middot; Phase Roadmap</h2>
+        <p class="text-xs text-stone/60">Click a phase to drill into its checklist.</p>
+      </div>
+      <div id="roadmap-canvas" class="p-5 overflow-x-auto"></div>
+      <div id="roadmap-detail" class="hidden border-t border-navy/10 bg-parchment/40 px-5 py-4"></div>
+    </section>
+
+    <!-- ===================== 4. LIVE BUILD STATUS ===================== -->
+    <section id="sec-build" class="bg-white rounded-xl shadow-crest border border-navy/10 overflow-hidden">
+      <div class="px-5 py-3 border-b border-navy/10 flex items-center justify-between">
+        <h2 class="font-heraldic text-lg text-navy tracking-wide">4 &middot; Live Build Status</h2>
+        <div class="flex items-center gap-2 text-xs text-stone/60">
+          <span id="build-refresh-dot" class="w-2 h-2 rounded-full bg-stone/30"></span>
+          <span id="build-refresh-label">auto-refresh 60s</span>
+        </div>
+      </div>
+      <div id="build-canvas" class="p-5 grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+      <div id="build-activity" class="border-t border-navy/10 bg-parchment/40 px-5 py-4"></div>
+    </section>
+
+    <!-- ===================== 5. AUTO-TRACKED GOALS ===================== -->
+    <section id="sec-goals" class="bg-white rounded-xl shadow-crest border border-navy/10 overflow-hidden">
+      <div class="px-5 py-3 border-b border-navy/10 flex items-center justify-between">
+        <h2 class="font-heraldic text-lg text-navy tracking-wide">5 &middot; Goals &amp; Countdowns</h2>
+        <p class="text-xs text-stone/60">On-track indicators auto-tune from phase progress.</p>
+      </div>
+      <!-- Acquisition Readiness wide tile (loads from /api/acquisition-readiness) -->
+      <div id="acquisition-readiness" class="px-5 pt-5"></div>
+      <div id="goals-canvas" class="p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ===================== 6. LEGAL & IP PROTECTION ===================== -->
+    <section id="sec-legal" class="bg-white rounded-xl shadow-crest border border-navy/10 overflow-hidden">
+      <div class="px-5 py-3 border-b border-navy/10 flex items-center justify-between gap-3">
+        <div>
+          <h2 class="font-heraldic text-lg text-navy tracking-wide">6 &middot; Legal &amp; IP Protection</h2>
+          <p class="text-xs text-stone/60 mt-0.5">Defending the brand</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="legal-source-badge" class="hidden text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-gold/15 text-gold-dim border border-gold/40"></span>
+          <a href="/legal"
+            class="text-xs px-3 py-1.5 rounded bg-navy text-parchment hover:bg-navy-2 transition"
+            title="Attorney-ready live brief — patents, trademarks, domains, trade secrets, handoff, changelog">
+            &#9878; Attorney Brief &rarr;
+          </a>
+          <button id="legal-upload-btn" type="button"
+            class="text-xs px-3 py-1.5 rounded border border-navy/20 text-navy hover:bg-navy hover:text-parchment transition"
+            title="Paste trademark / domain research JSON to merge into the dashboard">
+            &#128228; Upload Research
+          </button>
+        </div>
+      </div>
+      <div id="legal-canvas" class="p-5 space-y-6"></div>
+    </section>
+
+    <!-- ===================== 7. COST TRACKERS ===================== -->
+    <section id="sec-costs" class="bg-white rounded-xl shadow-crest border border-navy/10 overflow-hidden">
+      <div class="px-5 py-3 border-b border-navy/10">
+        <h2 class="font-heraldic text-lg text-navy tracking-wide">7 &middot; Cost &amp; Revenue</h2>
+      </div>
+      <div class="p-5 grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div id="costs-build" class="space-y-3"></div>
+        <div id="costs-ops" class="space-y-3"></div>
+      </div>
+      <div id="burn-banner" class="border-t border-navy/10 bg-navy text-parchment px-5 py-5"></div>
+      <div id="mrr-chart" class="border-t border-navy/10 bg-parchment/40 px-5 py-4"></div>
+    </section>
+
+    <!-- ===================== 8. USAGE ANALYTICS ===================== -->
+    <section id="sec-analytics" class="bg-white rounded-xl shadow-crest border border-navy/10 overflow-hidden">
+      <div class="px-5 py-3 border-b border-navy/10 flex items-center justify-between">
+        <h2 class="font-heraldic text-lg text-navy tracking-wide">8 &middot; Usage &amp; Engagement</h2>
+        <p class="text-xs text-stone/60">Wires up once Plausible / Posthog is installed in the kid app.</p>
+      </div>
+      <div id="analytics-canvas" class="p-5 space-y-5"></div>
+    </section>
+
+    <footer class="text-center text-xs text-stone/50 pt-6 pb-10">
+      Griffin Hall Executive Dashboard &middot; built for John &middot;
+      <span id="footer-stamp"></span>
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

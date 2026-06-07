@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Griffin Hall — Intellectual Property Brief</title>
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><text y='52' font-size='52'>&#9878;</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #111;
+      --ink-soft: #333;
+      --rule: #d8d2c1;
+      --paper: #fbf8f0;
+      --shade: #f3eee0;
+      --accent: #1a2942;
+      --warn: #9b2226;
+      --good: #2d6a4f;
+      --mute: #6b6b6b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+      font-size: 12.5pt;
+      line-height: 1.55;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--accent);
+      color: #f4ecd8;
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 11pt;
+      border-bottom: 3px solid #c9a44c;
+    }
+    .toolbar a { color: #c9a44c; text-decoration: none; }
+    .toolbar a:hover { text-decoration: underline; }
+    .toolbar .actions { display: flex; gap: 8px; }
+    .btn {
+      background: #c9a44c;
+      color: #1a2942;
+      border: 0;
+      padding: 7px 14px;
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 10.5pt;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 2px;
+    }
+    .btn.secondary {
+      background: transparent;
+      color: #c9a44c;
+      border: 1px solid #c9a44c;
+    }
+    .btn:hover { filter: brightness(1.06); }
+    .page {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 56px 64px 96px;
+      background: var(--paper);
+    }
+    h1.brief-title {
+      font-size: 22pt;
+      margin: 0 0 4px;
+      letter-spacing: 0.02em;
+    }
+    .brief-sub {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 10pt;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--mute);
+      margin-bottom: 28px;
+    }
+    .meta-block {
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 14px 0;
+      margin-bottom: 36px;
+      font-size: 11pt;
+      color: var(--ink-soft);
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      row-gap: 6px;
+      column-gap: 18px;
+    }
+    .meta-block dt {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 9.5pt;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--mute);
+      margin: 0;
+    }
+    .meta-block dd { margin: 0; }
+    h2.section {
+      font-size: 15pt;
+      margin: 40px 0 6px;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 4px;
+      letter-spacing: 0.02em;
+    }
+    h2.section .sec-num {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 10pt;
+      color: var(--mute);
+      letter-spacing: 0.2em;
+      margin-right: 10px;
+      vertical-align: middle;
+    }
+    p.lead {
+      font-style: italic;
+      color: var(--ink-soft);
+      margin: 6px 0 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10.5pt;
+      margin: 8px 0 18px;
+    }
+    table th, table td {
+      text-align: left;
+      vertical-align: top;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--rule);
+    }
+    table th {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 9pt;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mute);
+      background: var(--shade);
+      border-bottom: 1px solid var(--rule);
+      white-space: nowrap;
+    }
+    table tr:last-child td { border-bottom: 0; }
+    .pill {
+      display: inline-block;
+      padding: 1px 7px;
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 8.5pt;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: 3px;
+      border: 1px solid currentColor;
+      white-space: nowrap;
+    }
+    .pill.good { color: var(--good); }
+    .pill.warn { color: #a06b1a; }
+    .pill.bad  { color: var(--warn); }
+    .pill.mute { color: var(--mute); }
+    ul.kv { list-style: none; padding-left: 0; margin: 0 0 14px; }
+    ul.kv li { padding: 5px 0; border-bottom: 1px solid var(--rule); }
+    ul.kv li:last-child { border-bottom: 0; }
+    ul.kv .label {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 9.5pt;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--mute);
+      margin-right: 10px;
+    }
+    .ts-card {
+      border-left: 3px solid var(--accent);
+      padding: 6px 0 6px 14px;
+      margin-bottom: 16px;
+    }
+    .ts-card h3 {
+      margin: 0 0 4px;
+      font-size: 12pt;
+    }
+    .ts-card p { margin: 0 0 4px; color: var(--ink-soft); font-size: 11pt; }
+    .ts-card .prot {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 9.5pt;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--mute);
+    }
+    .handoff-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+    .handoff-grid h3 {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 10.5pt;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--mute);
+      margin: 0 0 6px;
+    }
+    .handoff-grid p, .handoff-grid li { font-size: 11pt; }
+    .data-arch { margin-top: 6px; }
+    .data-arch .da-principle {
+      background: var(--paper-tint, #f8f4ea);
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      margin: 10px 0 18px;
+    }
+    .data-arch .da-principle h3 {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 11pt;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--mute);
+      margin: 0 0 4px;
+    }
+    .data-arch .da-principle p.headline {
+      font-size: 14pt;
+      font-weight: 600;
+      margin: 0 0 6px;
+    }
+    .data-arch .da-principle p.rationale {
+      font-size: 11pt;
+      margin: 0;
+      color: var(--ink-soft);
+    }
+    .data-arch table.da-store th,
+    .data-arch table.da-store td {
+      vertical-align: top;
+      font-size: 11pt;
+    }
+    .data-arch .da-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin: 12px 0 18px;
+    }
+    .data-arch .da-grid h3 {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 10.5pt;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--mute);
+      margin: 0 0 6px;
+    }
+    .data-arch .da-grid ul { margin: 4px 0 0 18px; padding: 0; }
+    .data-arch .da-grid li { font-size: 11pt; margin-bottom: 4px; }
+    .data-arch .da-ask {
+      background: #fff7e6;
+      border-left: 4px solid #c47a00;
+      padding: 12px 16px;
+      margin-top: 14px;
+      font-size: 11pt;
+    }
+    .data-arch .da-ask strong { display: block; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.1em; font-size: 10pt; color: #8a5500; }
+    @media (max-width: 600px) {
+      .data-arch .da-grid { grid-template-columns: 1fr; }
+    }
+    .changelog-row {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 11pt;
+    }
+    .changelog-row:last-child { border-bottom: 0; }
+    .changelog-row .when {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 9.5pt;
+      color: var(--mute);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-right: 10px;
+    }
+    .changelog-row .who { font-style: italic; color: var(--ink-soft); }
+    .doc-link {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-size: 9.5pt;
+      color: var(--accent);
+    }
+    .doc-link a { color: var(--accent); }
+    .empty {
+      font-style: italic;
+      color: var(--mute);
+    }
+    .num-right { text-align: right; }
+    .footer-note {
+      margin-top: 64px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      font-size: 9.5pt;
+      color: var(--mute);
+      font-family: 'IBM Plex Sans', sans-serif;
+    }
+    .footer-note code {
+      background: var(--shade);
+      padding: 1px 5px;
+      border-radius: 2px;
+      font-size: 9pt;
+    }
+    .toc {
+      background: var(--shade);
+      border: 1px solid var(--rule);
+      padding: 14px 18px;
+      margin-bottom: 36px;
+      font-size: 11pt;
+    }
+    .toc ol {
+      margin: 6px 0 0;
+      padding-left: 22px;
+      columns: 2;
+      column-gap: 32px;
+    }
+    .toc a { color: var(--accent); text-decoration: none; }
+    .toc a:hover { text-decoration: underline; }
+    @media (max-width: 720px) {
+      .page { padding: 32px 20px 64px; }
+      .meta-block { grid-template-columns: 1fr; }
+      .meta-block dt { margin-top: 8px; }
+      table { font-size: 10pt; }
+      table th, table td { padding: 6px 6px; }
+      .toc ol { columns: 1; }
+    }
+    @media print {
+      .toolbar { display: none; }
+      body { background: white; }
+      .page { padding: 24px 0; max-width: 100%; }
+      h2.section { page-break-after: avoid; }
+      table, .ts-card, .changelog-row { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <div>
+      <a href="/">&larr; Executive Dashboard</a>
+      <span style="margin: 0 14px; opacity: 0.4;">|</span>
+      <span style="font-weight: 600; letter-spacing: 0.04em;">IP BRIEF</span>
+    </div>
+    <div class="actions">
+      <button class="btn secondary" id="btn-export-md" type="button" title="Download the entire brief as a Markdown file an attorney can paste into Word">DOWNLOAD .MD</button>
+      <button class="btn" id="btn-export-pdf" type="button" title="Open the print dialog — choose Save as PDF for an attorney-ready file">EXPORT FOR ATTORNEY</button>
+    </div>
+  </div>
+
+  <main class="page" id="brief-root">
+    <div id="brief-loading" class="empty" style="padding: 80px 0; text-align: center;">Loading brief&hellip;</div>
+  </main>
+
+  <script>
+    (async function () {
+      const root = document.getElementById('brief-root');
+      const loadingEl = document.getElementById('brief-loading');
+
+      let data;
+      try {
+        const r = await fetch('/data/legal-brief.json', { cache: 'no-store' });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        data = await r.json();
+      } catch (err) {
+        loadingEl.textContent = 'Failed to load /data/legal-brief.json: ' + (err && err.message || err);
+        return;
+      }
+
+      function esc(s) {
+        if (s == null) return '';
+        return String(s)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+      function dash(v) {
+        if (v === null || v === undefined || v === '') return '<span class="empty">—</span>';
+        return esc(v);
+      }
+      function pill(label, tone) {
+        return '<span class="pill ' + (tone || 'mute') + '">' + esc(label) + '</span>';
+      }
+      function statusPillForPatent(s) {
+        s = (s || '').toLowerCase();
+        if (s === 'filed' || s === 'patent-pending') return pill(s, 'good');
+        if (s === 'converted')                       return pill(s, 'good');
+        if (s === 'abandoned')                       return pill(s, 'bad');
+        if (s === 'drafted')                         return pill(s, 'warn');
+        return pill(s || 'unknown', 'mute');
+      }
+      function statusPillForTM(s) {
+        s = (s || '').toLowerCase();
+        if (s === 'registered')          return pill(s, 'good');
+        if (s === 'filed' || s === 'pending') return pill(s, 'warn');
+        if (s === 'not_filed' || s === 'naming_in_progress') return pill(s.replace(/_/g, ' '), 'mute');
+        if (s === 'refused' || s === 'abandoned') return pill(s, 'bad');
+        return pill(s || 'unknown', 'mute');
+      }
+      function searchPill(s) {
+        s = (s || '').toLowerCase();
+        if (s === 'clear')    return pill('clear', 'good');
+        if (s === 'conflict') return pill('conflict', 'bad');
+        if (s === 'pending')  return pill('pending', 'warn');
+        if (s === 'n/a' || s === 'na') return pill('n/a', 'mute');
+        return pill(s || 'unknown', 'mute');
+      }
+      function domainPill(s) {
+        s = (s || '').toLowerCase();
+        if (s === 'available' || s === 'registered')   return pill(s, 'good');
+        if (s === 'taken')                              return pill('taken', 'bad');
+        if (s === 'for-sale' || s === 'verify' || s === 'needs manual verify') return pill(s.replace('needs manual ', ''), 'warn');
+        if (s === 'skip')                               return pill('skip', 'mute');
+        return pill(s || 'unknown', 'mute');
+      }
+      function money(n) {
+        if (n === null || n === undefined) return '<span class="empty">—</span>';
+        if (typeof n === 'string') return esc(n);
+        try { return '$' + Number(n).toLocaleString('en-US'); } catch { return esc(String(n)); }
+      }
+
+      // ---- Render header ----
+      const owner = data.owner || {};
+      const liveLinks = (owner.live_implementations || [])
+        .map(u => '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u) + '</a>').join('<br>');
+      const lastChange = (data.changelog && data.changelog[data.changelog.length - 1]) || {};
+
+      const header = ''
+        + '<h1 class="brief-title">' + esc(data.doc_title || 'Intellectual Property Brief') + '</h1>'
+        + '<div class="brief-sub">Live document &middot; Last updated ' + esc(lastChange.date || 'unknown') + '</div>'
+        + '<dl class="meta-block">'
+        +   '<dt>Principal</dt><dd>' + dash(owner.principal) + '</dd>'
+        +   '<dt>Contact</dt><dd>' + (owner.contact_email ? '<a href="mailto:' + esc(owner.contact_email) + '">' + esc(owner.contact_email) + '</a>' : '<span class="empty">—</span>') + '</dd>'
+        +   '<dt>Business entity</dt><dd>' + dash(owner.business_entity) + '</dd>'
+        +   '<dt>Jurisdiction</dt><dd>' + dash(owner.jurisdiction) + '</dd>'
+        +   '<dt>Live implementations</dt><dd>' + (liveLinks || '<span class="empty">—</span>') + '</dd>'
+        + '</dl>';
+
+      const toc = ''
+        + '<div class="toc">'
+        +   '<strong>Contents</strong>'
+        +   '<ol>'
+        +     '<li><a href="#sec-patents">Provisional Patents</a></li>'
+        +     '<li><a href="#sec-trademarks">Trademarks</a></li>'
+        +     '<li><a href="#sec-domains">Domains</a></li>'
+        +     '<li><a href="#sec-tradesecrets">Trade Secrets</a></li>'
+        +     '<li><a href="#sec-dataarch">Data Architecture (Minimum Storage)</a></li>'
+        +     '<li><a href="#sec-handoff">Attorney Handoff</a></li>'
+        +     '<li><a href="#sec-changelog">Changelog</a></li>'
+        +   '</ol>'
+        + '</div>';
+
+      // ---- Patents ----
+      const patents = data.patents || [];
+      const patentRows = patents.length ? patents.map(p => {
+        const docCell = p.doc_path
+          ? '<a href="' + esc(p.doc_path) + '" target="_blank" rel="noopener" class="doc-link">view draft &#8599;</a>'
+          : '<span class="empty">—</span>';
+        return ''
+          + '<tr>'
+          +   '<td>' + statusPillForPatent(p.status) + '</td>'
+          +   '<td><strong>' + esc(p.title) + '</strong><br><span style="color: var(--ink-soft); font-size: 10pt;">' + esc(p.novel_invention_summary || '') + '</span></td>'
+          +   '<td>' + dash(p.inventor) + '<br><span style="color: var(--mute); font-size: 9.5pt;">' + esc(p.assignee || '') + '</span></td>'
+          +   '<td>' + dash(p.filed_date) + '<br><span style="color: var(--mute); font-size: 9.5pt;">' + (p.uspto_application_number ? 'App ' + esc(p.uspto_application_number) : '<span class="empty">app # pending</span>') + '</span></td>'
+          +   '<td>' + dash(p.conversion_deadline) + '</td>'
+          +   '<td>' + docCell + '</td>'
+          + '</tr>';
+      }).join('') : '<tr><td colspan="6" class="empty" style="text-align:center; padding:20px;">No patents recorded.</td></tr>';
+
+      const patentsSection = ''
+        + '<h2 class="section" id="sec-patents"><span class="sec-num">1</span>PROVISIONAL PATENTS</h2>'
+        + '<p class="lead">Four provisional applications drafted; none yet filed with the USPTO. Each provisional locks a 12-month priority window from its filing date.</p>'
+        + '<table>'
+        +   '<thead><tr><th>Status</th><th>Title &amp; novel invention</th><th>Inventor / Assignee</th><th>Filed / App #</th><th>12-month deadline</th><th>Draft</th></tr></thead>'
+        +   '<tbody>' + patentRows + '</tbody>'
+        + '</table>';
+
+      // ---- Trademarks ----
+      const trademarks = data.trademarks || [];
+      const tmRows = trademarks.length ? trademarks.map(t => {
+        const classes = (t.uspto_classes || []).join(', ') || '<span class="empty">—</span>';
+        return ''
+          + '<tr>'
+          +   '<td><strong>' + esc(t.mark) + '</strong></td>'
+          +   '<td>' + classes + '</td>'
+          +   '<td>' + statusPillForTM(t.registration_status) + '</td>'
+          +   '<td>' + searchPill(t.search_result) + '</td>'
+          +   '<td>' + dash(t.filed_date) + '</td>'
+          +   '<td>' + dash(t.serial_number) + '</td>'
+          + '</tr>';
+      }).join('') : '<tr><td colspan="6" class="empty" style="text-align:center; padding:20px;">No trademark records.</td></tr>';
+
+      const tmSection = ''
+        + '<h2 class="section" id="sec-trademarks"><span class="sec-num">2</span>TRADEMARKS</h2>'
+        + '<p class="lead">Desk-research clearance complete as of ' + esc(lastChange.date || '2026-05-23') + '. All marks require independent USPTO TESS confirmation and attorney clearance opinion before filing.</p>'
+        + '<table>'
+        +   '<thead><tr><th>Mark</th><th>USPTO class</th><th>Status</th><th>Search</th><th>Filed</th><th>Serial #</th></tr></thead>'
+        +   '<tbody>' + tmRows + '</tbody>'
+        + '</table>';
+
+      // ---- Domains ----
+      const domains = data.domains || [];
+      const domRows = domains.length ? domains.map(d => {
+        const cost = d.cost_usd != null ? money(d.cost_usd) + '/yr'
+                    : (d.acquisition_cost_estimate_usd_range ? 'Acq. ' + esc(d.acquisition_cost_estimate_usd_range) : '<span class="empty">—</span>');
+        return ''
+          + '<tr>'
+          +   '<td><strong>' + esc(d.domain) + '</strong></td>'
+          +   '<td>' + domainPill(d.status) + '</td>'
+          +   '<td>' + dash(d.registrar) + '</td>'
+          +   '<td>' + dash(d.renewal_date) + '</td>'
+          +   '<td class="num-right">' + cost + '</td>'
+          + '</tr>';
+      }).join('') : '<tr><td colspan="5" class="empty" style="text-align:center; padding:20px;">No domain records.</td></tr>';
+
+      const domSection = ''
+        + '<h2 class="section" id="sec-domains"><span class="sec-num">3</span>DOMAINS</h2>'
+        + '<p class="lead">Holdings, targets, and acquisitions. Renewal dates populate as registrations are completed.</p>'
+        + '<table>'
+        +   '<thead><tr><th>Domain</th><th>Status</th><th>Registrar</th><th>Renewal</th><th class="num-right">Cost</th></tr></thead>'
+        +   '<tbody>' + domRows + '</tbody>'
+        + '</table>';
+
+      // ---- Trade secrets ----
+      const tsList = (data.trade_secrets || []).map(t => ''
+        + '<div class="ts-card">'
+        +   '<h3>' + esc(t.name) + '</h3>'
+        +   '<p>' + esc(t.description) + '</p>'
+        +   '<div class="prot">Protection: ' + esc(t.protection_method) + '</div>'
+        + '</div>').join('') || '<p class="empty">No trade-secret records.</p>';
+
+      const tsSection = ''
+        + '<h2 class="section" id="sec-tradesecrets"><span class="sec-num">4</span>TRADE SECRETS</h2>'
+        + '<p class="lead">Know-how protected by confidentiality and access control rather than patent. Deliberately not disclosed in any filing.</p>'
+        + tsList;
+
+
+      // ---- Data Architecture (Minimum Storage) ----
+      const da = data.data_architecture || null;
+      let dataArchSection = '';
+      if (da) {
+        const wsRows = (da.what_we_store || []).map(row => ''
+          + '<tr>'
+          +   '<td><strong>' + esc(row.tier) + '</strong></td>'
+          +   '<td>' + esc(row.stored || '') + '</td>'
+          +   '<td>' + esc(row.not_stored || '') + '</td>'
+          + '</tr>').join('');
+
+        const pad = da.parent_audit_dashboard || {};
+        const seeList = (pad.parents_see || []).map(x => '<li>' + esc(x) + '</li>').join('');
+        const noseeList = (pad.parents_do_not_see || []).map(x => '<li>' + esc(x) + '</li>').join('');
+
+        const tos = da.tos_language_implications || {};
+        const disclosures = (tos.required_disclosures || []).map(x => '<li>' + esc(x) + '</li>').join('');
+
+        const tradeoffs = (da.tradeoffs_accepted || []).map(x => '<li>' + esc(x) + '</li>').join('');
+
+        dataArchSection = ''
+          + '<h2 class="section" id="sec-dataarch"><span class="sec-num">5</span>DATA ARCHITECTURE (MINIMUM STORAGE)</h2>'
+          + '<p class="lead">' + esc(da.lead || '') + '</p>'
+          + '<div class="data-arch">'
+          +   '<div class="da-principle">'
+          +     '<h3>The principle</h3>'
+          +     '<p class="headline">' + esc((da.principle || {}).headline || '') + '</p>'
+          +     '<p class="rationale">' + esc((da.principle || {}).rationale || '') + '</p>'
+          +   '</div>'
+          +   '<h3 style="font-family:\'IBM Plex Sans\',sans-serif;font-size:10.5pt;letter-spacing:0.14em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px;">What we store</h3>'
+          +   '<table class="da-store">'
+          +     '<thead><tr><th style="width:24%;">Tier</th><th style="width:38%;">Stored</th><th style="width:38%;">Deliberately NOT stored</th></tr></thead>'
+          +     '<tbody>' + wsRows + '</tbody>'
+          +   '</table>'
+          +   '<h3 style="font-family:\'IBM Plex Sans\',sans-serif;font-size:10.5pt;letter-spacing:0.14em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px;">Parent Audit Dashboard — scope</h3>'
+          +   '<p style="font-size:11pt;margin:0 0 6px;">' + esc(pad.purpose || '') + '</p>'
+          +   '<div class="da-grid">'
+          +     '<div><h3>Parents see</h3><ul>' + (seeList || '<li class="empty">—</li>') + '</ul></div>'
+          +     '<div><h3>Parents do NOT see</h3><ul>' + (noseeList || '<li class="empty">—</li>') + '</ul></div>'
+          +   '</div>'
+          +   '<h3 style="font-family:\'IBM Plex Sans\',sans-serif;font-size:10.5pt;letter-spacing:0.14em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px;">TOS language implications</h3>'
+          +   '<p style="font-size:11pt;margin:0 0 6px;">' + esc(tos.context || '') + '</p>'
+          +   '<ol style="font-size:11pt;margin:6px 0 0 22px;">' + disclosures + '</ol>'
+          +   '<h3 style="font-family:\'IBM Plex Sans\',sans-serif;font-size:10.5pt;letter-spacing:0.14em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px;">Trade-offs accepted</h3>'
+          +   '<ul style="font-size:11pt;margin:0 0 0 22px;">' + tradeoffs + '</ul>'
+          +   '<div class="da-ask"><strong>Attorney ask</strong>' + esc(da.attorney_ask || '') + '</div>'
+          + '</div>';
+      }
+
+      // ---- Attorney handoff ----
+      const h = data.attorney_handoff || {};
+      const oqList = (h.open_questions || []).map(x => '<li>' + esc(x) + '</li>').join('');
+      const dlList = (h.imminent_deadlines || []).map(x => '<li>' + esc(x) + '</li>').join('');
+      const nsList = (h.recommended_next_steps || []).map(x => '<li>' + esc(x) + '</li>').join('');
+      const bbList = (h.budget_breakdown || []).map(x => ''
+        + '<tr><td>' + esc(x.category) + '</td><td class="num-right">' + money(x.usd) + '</td></tr>').join('');
+
+      const handoffSection = ''
+        + '<h2 class="section" id="sec-handoff"><span class="sec-num">6</span>ATTORNEY HANDOFF</h2>'
+        + '<p class="lead">Everything counsel needs to take this on.</p>'
+        + '<div class="handoff-grid">'
+        +   '<div><h3>Existing filings</h3><p>' + dash(h.existing_filings) + '</p></div>'
+        +   '<div><h3>Open questions</h3><ol>' + (oqList || '<li class="empty">—</li>') + '</ol></div>'
+        +   '<div><h3>Imminent deadlines</h3><ul>' + (dlList || '<li class="empty">—</li>') + '</ul></div>'
+        +   '<div><h3>Recommended next steps</h3><ol>' + (nsList || '<li class="empty">—</li>') + '</ol></div>'
+        +   '<div>'
+        +     '<h3>Estimated annual IP budget at current trajectory</h3>'
+        +     '<p style="font-size: 16pt; font-weight: 600;">' + money(h.estimated_annual_ip_budget_current_trajectory_usd) + '</p>'
+        +     (bbList ? '<table><thead><tr><th>Category</th><th class="num-right">USD</th></tr></thead><tbody>' + bbList + '</tbody></table>' : '')
+        +   '</div>'
+        + '</div>';
+
+      // ---- Changelog ----
+      const clRows = (data.changelog || []).slice().reverse().map(c => ''
+        + '<div class="changelog-row">'
+        +   '<span class="when">' + esc(c.date) + '</span>'
+        +   '<span class="who">' + esc(c.actor) + '</span>'
+        +   '<div style="margin-top: 2px;">' + esc(c.change) + '</div>'
+        + '</div>').join('') || '<p class="empty">No changes recorded.</p>';
+
+      const changelogSection = ''
+        + '<h2 class="section" id="sec-changelog"><span class="sec-num">7</span>CHANGELOG</h2>'
+        + '<p class="lead">Every change to this brief, newest first.</p>'
+        + clRows;
+
+      const footer = ''
+        + '<div class="footer-note">'
+        +   'This brief is a live document. To append a new entry, edit '
+        +   '<code>/data/legal-brief.json</code> in <code>bullet05887/griffin-exec-dashboard</code>, '
+        +   'add a corresponding <code>changelog</code> entry, commit and push, then redeploy.'
+        + '</div>';
+
+      root.innerHTML = header + toc + patentsSection + tmSection + domSection + tsSection + dataArchSection + handoffSection + changelogSection + footer;
+
+      // ---- Export buttons ----
+      document.getElementById('btn-export-pdf').addEventListener('click', function () {
+        window.print();
+      });
+
+      document.getElementById('btn-export-md').addEventListener('click', function () {
+        const md = renderMarkdown(data);
+        const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        const today = new Date().toISOString().slice(0, 10);
+        a.href = url;
+        a.download = 'Griffin-Hall-IP-Brief-' + today + '.md';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+
+      function renderMarkdown(d) {
+        const o = d.owner || {};
+        const last = (d.changelog || [])[ (d.changelog || []).length - 1 ] || {};
+        const lines = [];
+        lines.push('# ' + (d.doc_title || 'Intellectual Property Brief'));
+        lines.push('');
+        lines.push('_Live document — last updated ' + (last.date || 'unknown') + '_');
+        lines.push('');
+        lines.push('| Field | Value |');
+        lines.push('|---|---|');
+        lines.push('| Principal | ' + (o.principal || '—') + ' |');
+        lines.push('| Contact | ' + (o.contact_email || '—') + ' |');
+        lines.push('| Business entity | ' + (o.business_entity || '—') + ' |');
+        lines.push('| Jurisdiction | ' + (o.jurisdiction || '—') + ' |');
+        lines.push('| Live implementations | ' + ((o.live_implementations || []).join(', ') || '—') + ' |');
+        lines.push('');
+
+        lines.push('## 1. Provisional Patents');
+        lines.push('');
+        lines.push('| Status | Title | Novel invention | Inventor / Assignee | Filed | App # | 12-month deadline | Draft |');
+        lines.push('|---|---|---|---|---|---|---|---|');
+        (d.patents || []).forEach(p => {
+          lines.push('| ' + (p.status || '—')
+            + ' | ' + (p.title || '—')
+            + ' | ' + (p.novel_invention_summary || '—').replace(/\|/g, '\\|')
+            + ' | ' + ((p.inventor || '—') + ' / ' + (p.assignee || '—'))
+            + ' | ' + (p.filed_date || '—')
+            + ' | ' + (p.uspto_application_number || '—')
+            + ' | ' + (p.conversion_deadline || '—')
+            + ' | ' + (p.doc_path || '—')
+            + ' |');
+        });
+        lines.push('');
+
+        lines.push('## 2. Trademarks');
+        lines.push('');
+        lines.push('| Mark | USPTO class | Registration | Search | Filed | Serial # |');
+        lines.push('|---|---|---|---|---|---|');
+        (d.trademarks || []).forEach(t => {
+          lines.push('| ' + (t.mark || '—')
+            + ' | ' + ((t.uspto_classes || []).join(', ') || '—')
+            + ' | ' + (t.registration_status || '—')
+            + ' | ' + (t.search_result || '—')
+            + ' | ' + (t.filed_date || '—')
+            + ' | ' + (t.serial_number || '—')
+            + ' |');
+        });
+        lines.push('');
+
+        lines.push('## 3. Domains');
+        lines.push('');
+        lines.push('| Domain | Status | Registrar | Renewal | Cost |');
+        lines.push('|---|---|---|---|---|');
+        (d.domains || []).forEach(x => {
+          const cost = x.cost_usd != null ? '$' + x.cost_usd + '/yr'
+                      : (x.acquisition_cost_estimate_usd_range ? 'Acq. ' + x.acquisition_cost_estimate_usd_range : '—');
+          lines.push('| ' + (x.domain || '—')
+            + ' | ' + (x.status || '—')
+            + ' | ' + (x.registrar || '—')
+            + ' | ' + (x.renewal_date || '—')
+            + ' | ' + cost
+            + ' |');
+        });
+        lines.push('');
+
+        lines.push('## 4. Trade Secrets');
+        lines.push('');
+        (d.trade_secrets || []).forEach(t => {
+          lines.push('### ' + (t.name || '—'));
+          lines.push('');
+          lines.push(t.description || '—');
+          lines.push('');
+          lines.push('_Protection: ' + (t.protection_method || '—') + '_');
+          lines.push('');
+        });
+
+        lines.push('## 5. Attorney Handoff');
+        lines.push('');
+        const hh = d.attorney_handoff || {};
+        lines.push('**Existing filings.** ' + (hh.existing_filings || '—'));
+        lines.push('');
+        lines.push('**Open questions.**');
+        (hh.open_questions || []).forEach((x, i) => lines.push((i + 1) + '. ' + x));
+        lines.push('');
+        lines.push('**Imminent deadlines.**');
+        (hh.imminent_deadlines || []).forEach(x => lines.push('- ' + x));
+        lines.push('');
+        lines.push('**Recommended next steps.**');
+        (hh.recommended_next_steps || []).forEach((x, i) => lines.push((i + 1) + '. ' + x));
+        lines.push('');
+        lines.push('**Estimated annual IP budget at current trajectory: $' + (hh.estimated_annual_ip_budget_current_trajectory_usd || '—') + '.**');
+        lines.push('');
+        if ((hh.budget_breakdown || []).length) {
+          lines.push('| Category | USD |');
+          lines.push('|---|---|');
+          (hh.budget_breakdown || []).forEach(b => lines.push('| ' + (b.category || '—') + ' | $' + (b.usd || 0) + ' |'));
+          lines.push('');
+        }
+
+        lines.push('## 6. Changelog');
+        lines.push('');
+        (d.changelog || []).slice().reverse().forEach(c => {
+          lines.push('- **' + (c.date || '—') + '** — ' + (c.actor || '—') + ': ' + (c.change || '—'));
+        });
+        lines.push('');
+
+        return lines.join('\n');
+      }
+    })();
+  </script>
+</body>
+</html>

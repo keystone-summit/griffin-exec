@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Griffin Hall — Sign in</title>
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><text y='52' font-size='52'>&#129538;</text></svg>" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:      '#1a2942',
+            'navy-2':  '#0f1b30',
+            gold:      '#c9a44c',
+            'gold-dim':'#8c7232',
+            parchment: '#f4ecd8',
+            crimson:   '#9b2226'
+          },
+          fontFamily: {
+            heraldic: ['Cinzel', 'Trajan', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    body { background: linear-gradient(180deg,#0f1b30 0%,#1a2942 100%); color: #f4ecd8; font-family: Inter, system-ui, sans-serif; }
+    .crest { font-family: Cinzel, serif; letter-spacing: 0.08em; }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center px-4">
+  <form method="POST" action="/api/login" class="w-full max-w-sm bg-[#1a2942] border border-[#8c7232]/40 rounded-lg shadow-2xl p-8">
+    <div class="text-center mb-6">
+      <div class="text-4xl mb-2">&#129538;</div>
+      <h1 class="crest text-2xl font-bold text-[#c9a44c]">Griffin Hall</h1>
+      <p class="text-xs uppercase tracking-widest text-[#f4ecd8]/60 mt-1">Executive Dashboard</p>
+    </div>
+
+    <label class="block text-sm mb-2 text-[#f4ecd8]/80" for="pin">PIN</label>
+    <input
+      id="pin"
+      name="pin"
+      type="text"
+      inputmode="numeric"
+      pattern="[0-9]{6}"
+      maxlength="6"
+      minlength="6"
+      autocomplete="off"
+      autofocus
+      required
+      class="w-full px-3 py-3 rounded bg-[#0f1b30] border border-[#8c7232]/40 text-[#f4ecd8] focus:outline-none focus:ring-2 focus:ring-[#c9a44c] tracking-[0.4em] text-center text-xl"
+      placeholder="------"
+    />
+
+    <button type="submit" class="mt-5 w-full bg-[#c9a44c] hover:bg-[#b89238] text-[#0f1b30] font-semibold py-2 rounded transition">
+      Sign in
+    </button>
+
+    <p id="error" class="mt-4 text-sm text-[#9b2226] text-center hidden">Incorrect PIN. Try again.</p>
+    <p class="mt-6 text-[10px] text-center text-[#f4ecd8]/40 uppercase tracking-widest">Restricted &mdash; authorised personnel only</p>
+  </form>
+  <script>
+    if (new URLSearchParams(window.location.search).get('error')) {
+      document.getElementById('error').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>

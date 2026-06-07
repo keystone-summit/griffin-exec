@@ -1,0 +1,9 @@
+{
+  "name": "griffin-exec-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Griffin Hall Executive Dashboard — parent-brand + Griffin Hall command center (single-page app, heraldic palette).",
+  "engines": {
+    "node": ">=18"
+  }
+}
