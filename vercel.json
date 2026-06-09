@@ -5,19 +5,66 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/(.*\\.html)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
       ]
     }
   ],
   "functions": {
-    "api/build-status.js":                { "maxDuration": 10 },
-    "api/cost-summary.js":                { "maxDuration": 10 },
-    "api/analytics.js":                   { "maxDuration": 10 },
-    "api/mrr.js":                         { "maxDuration": 10 },
-    "api/acquisition-readiness.js":       { "maxDuration": 15 },
-    "api/research-acquisition-market.js": { "maxDuration": 60 },
-    "api/legal-status.js":                { "maxDuration": 10 }
+    "api/build-status.js": {
+      "maxDuration": 10
+    },
+    "api/cost-summary.js": {
+      "maxDuration": 10
+    },
+    "api/analytics.js": {
+      "maxDuration": 10
+    },
+    "api/mrr.js": {
+      "maxDuration": 10
+    },
+    "api/acquisition-readiness.js": {
+      "maxDuration": 15
+    },
+    "api/research-acquisition-market.js": {
+      "maxDuration": 60
+    },
+    "api/legal-status.js": {
+      "maxDuration": 10
+    }
   },
   "crons": [
     {
